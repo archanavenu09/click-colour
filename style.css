@@ -1,0 +1,49 @@
+body{
+    background: black;
+}
+.parent{
+    display:flex;
+    justify-content:center;
+}
+.red{
+   margin:0 10px;
+}
+.blue{
+    margin: 0 10px;
+}
+   
+   
+.white{
+   margin: 0 10px;
+}
+.child1{
+    color: red;
+    background-color:white;
+    padding: 10px;
+    
+    
+}
+.child2{
+    color:blue;
+    background-color: white;
+    padding: 10px;
+   
+}
+.ch3{
+     color:white;
+    background-color: red;
+    padding: 10px;
+    
+}
+.click{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+.ch4{
+    color: aqua;
+    background-color: pink;
+    padding: 10px;
+
+}
